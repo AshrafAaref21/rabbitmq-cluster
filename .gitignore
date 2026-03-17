@@ -1,0 +1,19 @@
+# RabbitMQ Cluster Gitignore
+
+# Local environment
+.env
+.env.local
+
+# Volumes (for testing)
+rabbitmq-*-data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
