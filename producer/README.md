@@ -18,5 +18,10 @@ go run ./cmd/producer
 
 - `AMQP_URL` (default: `amqp://guest:guest@localhost:5672/`)
 - `RABBITMQ_EXCHANGE` (default: `orders`)
+- `RABBITMQ_EXCHANGE_TYPE` (default: `direct`; options: `direct`, `topic`, `fanout`, `headers`)
+- `RABBITMQ_QUEUE` (default: `orders.created`)
+- `RABBITMQ_QUEUE_TYPE` (default: `classic`; options: `classic`, `quorum`, `stream`)
 - `RABBITMQ_ROUTING_KEY` (default: `created`)
+- `RABBITMQ_BIND_HEADERS` (used for `headers` exchange, default: `x-match=all,event=order.created`)
+- `RABBITMQ_PUBLISH_HEADERS` (used for `headers` exchange, default: `event=order.created`)
 - `MESSAGE` (default: sample JSON)
