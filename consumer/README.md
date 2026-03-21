@@ -27,3 +27,4 @@ go run ./cmd/consumer
 
 - AMQP_URL (default: amqp://guest:guest@localhost:5672/)
 - RABBITMQ_QUEUE (default: orders.created)
+- CONSUMER_WORKERS (default: 4)

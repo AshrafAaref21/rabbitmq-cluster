@@ -68,6 +68,14 @@ func (c *Consumer) Consume(queue string) (<-chan amqp.Delivery, error) {
 	)
 }
 
+func (c *Consumer) SetPrefetch(count int) error {
+	return c.ch.Qos(
+		count,
+		0,
+		false,
+	)
+}
+
 func (c *Consumer) Close() {
 	if c.ch != nil {
 		_ = c.ch.Close()
